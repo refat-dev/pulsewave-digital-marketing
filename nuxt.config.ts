@@ -14,4 +14,6 @@ export default defineNuxtConfig({
     },
   },
   runtimeConfig: { dataFile: "./data/store.json" },
+  // Payload is inlined in the HTML (also avoids an unstorage "/" key bug during `nuxt generate`).
+  experimental: { payloadExtraction: false },
 });

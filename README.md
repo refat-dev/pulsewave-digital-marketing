@@ -1,4 +1,21 @@
-# Pulsewave — Digital Marketing Agency (Website 07)
+# Pulsewave — Digital Marketing Agency 
+
+> **Live demo:** https://refat-dev.github.io/pulsewave-digital-marketing/  
+> **Repository:** https://github.com/refat-dev/pulsewave-digital-marketing
+
+## GitHub Pages deployment
+
+The live demo is a static build published from the `gh-pages` branch:
+
+```bash
+npm install
+npm run build:pages   # static build for https://refat-dev.github.io/pulsewave-digital-marketing/
+```
+
+`build:pages` builds the site under the `/pulsewave-digital-marketing/` base path and runs `scripts/gh-pages.mjs`, which prefixes the base path and adds `scripts/gh-shim.js`.
+
+GitHub Pages can't run server code, so on the live demo the shim handles the `/api/*` calls in the browser. Forms, validation and the other flows still work, but the data is saved in your browser's localStorage, and every message says "(Demo mode: saved in your browser.)". To store real submissions on a server, deploy the normal Node build (`npm run build` + `npm start`), as described below.
+
 
 A conversion-focused agency site. Patterns come from **clickminion.com**: aurora hero with a serif italic accent, fanned browser mockups, logo marquee, **stacked sticky case cards** and a **floating dock nav**.
 
