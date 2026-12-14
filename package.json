@@ -1,0 +1,17 @@
+{
+  "name": "pulsewave-marketing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pulsewave — digital marketing agency website. Nuxt 3 (Vue SSR) + GSAP + Lenis with Nitro server API.",
+  "scripts": { "dev": "nuxt dev --port 3007", "build": "nuxt build", "start": "node .output/server/index.mjs", "generate": "nuxt generate" },
+  "dependencies": {
+    "@fontsource/inter": "^5.0.0",
+    "@fontsource/instrument-serif": "^5.0.0",
+    "gsap": "^3.12.5",
+    "lenis": "^1.1.13",
+    "nuxt": "~3.13.2",
+    "vue": "^3.5.12",
+    "vue-router": "^4.4.5"
+  }
+}
