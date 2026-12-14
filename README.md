@@ -54,3 +54,24 @@ npm run build
 npm start                 # node .output/server/index.mjs (PORT env)
 ```
 Deploys to any Node host; Nitro presets also support Vercel and Netlify (set `NITRO_PRESET`). On serverless hosts, replace `server/utils/store.ts` with a database or CRM API.
+
+## Photography
+
+All photos are free images from [Unsplash](https://unsplash.com), used under the [Unsplash License](https://unsplash.com/license) and served from the Unsplash CDN in WebP/AVIF with responsive `srcset` and lazy loading. They are listed in `utils/images.ts`; replace the ids there to use your own photos.
+
+| Image | Photographer (Unsplash) | File |
+|---|---|---|
+| Dentist talking to a patient in a modern dental office | [@tdgphilippines](https://unsplash.com/@tdgphilippines) | [image](https://images.unsplash.com/photo-1777331903190-341a3dd0441b) |
+| Hiking backpacks on grass with mountains behind | [@blavon](https://unsplash.com/@blavon) | [image](https://images.unsplash.com/photo-1499803270242-467f7311582d) |
+| Student writing in a notebook | [@kyledevaras](https://unsplash.com/@kyledevaras) | [image](https://images.unsplash.com/photo-1514369118554-e20d93546b30) |
+| Team working together on laptops | [@anniespratt](https://unsplash.com/@anniespratt) | [image](https://images.unsplash.com/photo-1522071820081-009f0129c71c) |
+| Laptop showing website analytics on a glass table | [@kmuza](https://unsplash.com/@kmuza) | [image](https://images.unsplash.com/photo-1460925895917-afdab827c52f) |
+| Performance analytics graphs on a laptop screen | [@lukechesser](https://unsplash.com/@lukechesser) | [image](https://images.unsplash.com/photo-1551288049-bebda4e38f71) |
+| Woman holding a smartphone | [@viralyft](https://unsplash.com/@viralyft) | [image](https://images.unsplash.com/photo-1684134618795-4b5146cd33f0) |
+| Designer sketching ideas on paper | [@amayli](https://unsplash.com/@amayli) | [image](https://images.unsplash.com/photo-1578401056371-96e0b72cffd5) |
+| Website interface design on screen | [@dengxiangs](https://unsplash.com/@dengxiangs) | [image](https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86) |
+| Pulsewave strategists in a meeting around a table | [@cherrydeck](https://unsplash.com/@cherrydeck) | [image](https://images.unsplash.com/photo-1603202662747-00e33e7d1468) |
+| Portrait of Sana Malik | [@amirreza_momennia](https://unsplash.com/@amirreza_momennia) | [image](https://images.unsplash.com/photo-1701728667207-54b43dbdab97) |
+| Portrait of Oliver Grant | [@taumorfilms](https://unsplash.com/@taumorfilms) | [image](https://images.unsplash.com/photo-1610903866883-c280999dcc0e) |
+| Portrait of Rhea Kapoor | [@aminnaderloei](https://unsplash.com/@aminnaderloei) | [image](https://images.unsplash.com/photo-1760552069633-c05f246a5d8c) |
+| Portrait of Tariq Hasan | [@elsbethcat](https://unsplash.com/@elsbethcat) | [image](https://images.unsplash.com/photo-1609224871627-4f69e57d9380) |

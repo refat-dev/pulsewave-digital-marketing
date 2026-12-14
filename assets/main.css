@@ -152,3 +152,15 @@ html.lenis, html.lenis body { height: auto; } .lenis.lenis-smooth { scroll-behav
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 /* Inner pages: dark header text on light background */
 .hdr.light { color: var(--navy); } .hdr.light .burger { background: var(--paper); } .hdr.light .burger span { background: var(--navy); } .hdr.light .hdr-links a.router-link-active { color: #12775a; }
+
+/* ---------- Photography (Unsplash, see utils/images.ts) ---------- */
+.photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+.mock-body { position: relative; overflow: hidden; color: #fff; justify-content: flex-end; gap: 4px; }
+.mock-body .photo { position: absolute; inset: 0; }
+.mock-body::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,15,36,0) 30%, rgba(10,15,36,.75)); }
+.mock-body b, .mock-body span { position: relative; z-index: 1; }
+.page.has-photo .photo { height: 220px; border-radius: 10px; }
+.tile-photo { margin: -34px -34px 24px; height: 220px; overflow: hidden; border-radius: 28px 28px 0 0; }
+.tile-photo .photo { transition: transform .8s var(--ease); } .case-tile:hover .tile-photo .photo { transform: scale(1.06); }
+.detail-photo { border-radius: 28px; overflow: hidden; aspect-ratio: 20/9; margin-bottom: 40px; }
+.member span { overflow: hidden; }

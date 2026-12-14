@@ -17,7 +17,7 @@ onMounted(() => {
         <div class="cs-metrics"><div v-for="[v, l] in c.metrics" :key="l"><b>{{ v }}</b><span>{{ l }}</span></div></div>
         <NuxtLink :to="`/cases/${c.slug}`" class="btn btn-dark">Read case study <Icon name="arrow" :size="16" /></NuxtLink></div>
       <div class="cs-browser" aria-hidden="true"><div class="bar"><i /><i /><i /><span>{{ c.client.toLowerCase().replace(/\s/g, '') }}.com</span></div>
-        <div class="page"><div class="h" /><div class="l w8" /><div class="l w6" /><div class="btnx" /><div class="grid3"><span /><span /><span /></div></div></div>
+        <div class="page has-photo"><Photo :img="casePhotos[c.slug]" :w="640" :ratio="0.62" sizes="(max-width: 860px) 0px, 40vw" /><div class="h" /><div class="l w8" /><div class="l w6" /></div></div>
     </article>
   </div>
 </template>

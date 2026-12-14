@@ -23,7 +23,7 @@ onBeforeUnmount(() => clearInterval(timer));
       <ul v-reveal:stagger class="proof"><li><b>4.9/5</b> from 140+ reviews</li><li>Clients in <b>UK, UAE, US & BD</b></li><li><b>$48M+</b> revenue generated</li></ul>
     </div>
     <div class="mockups" aria-hidden="true">
-      <div v-for="(c, i) in cases.slice(0, 3)" :key="c.slug" class="mock" :class="`m${i}`"><div class="bar"><i /><i /><i /></div><div class="mock-body" :style="{ background: c.tint }"><b>{{ c.client }}</b><span>{{ c.metrics[0][0] }} {{ c.metrics[0][1] }}</span></div></div>
+      <div v-for="(c, i) in cases.slice(0, 3)" :key="c.slug" class="mock" :class="`m${i}`"><div class="bar"><i /><i /><i /></div><div class="mock-body" :style="{ background: c.tint }"><Photo :img="casePhotos[c.slug]" :w="420" :ratio="0.55" sizes="420px" priority /><b>{{ c.client }}</b><span>{{ c.metrics[0][0] }} {{ c.metrics[0][1] }}</span></div></div>
     </div>
   </section>
 
